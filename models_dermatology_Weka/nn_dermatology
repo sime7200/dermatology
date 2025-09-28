@@ -1,0 +1,978 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.functions.MultilayerPerceptron -L 0.3 -M 0.2 -N 500 -V 0 -S 0 -E 20 -H a
+Relation:     dermatology2-weka.filters.unsupervised.attribute.NumericToNominal-Rlast
+Instances:    366
+Attributes:   35
+              erythema
+              scaling
+              definite borders
+              itching
+              koebner phenomenon
+              polygonal papules
+              follicular papules
+              oral mucosal involvement
+              knee and elbow involvement
+              scalp involvement
+              family history
+              melanin incontinence
+              eosinophils in the infiltrate
+              PNL infiltrate
+              fibrosis of the papillary dermis
+              exocytosis
+              acanthosis
+              hyperkeratosis
+              parakeratosis
+              clubbing of the rete ridges
+              elongation of the rete ridges
+              thinning of the suprapapillary epidermis
+              spongiform pustule
+              munro microabcess
+              focal hypergranulosis
+              disappearance of the granular layer
+              vacuolisation and damage of basal layer
+              spongiosis
+              saw-tooth appearance of retes
+              follicular horn plug
+              perifollicular parakeratosis
+              inflammatory monoluclear inflitrate
+              band-like infiltrate
+              Age
+              Class
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+Sigmoid Node 0
+    Inputs    Weights
+    Threshold    -1.6277907821279882
+    Node 6    2.461248017114226
+    Node 7    0.29123438742864094
+    Node 8    -1.8385631347848768
+    Node 9    -1.7614568502399406
+    Node 10    -0.5044732617918892
+    Node 11    -3.0807738088608834
+    Node 12    0.8612375984381266
+    Node 13    1.6717827454962326
+    Node 14    2.162037595968755
+    Node 15    -2.17797906588332
+    Node 16    0.8710779036726154
+    Node 17    0.5022213448097469
+    Node 18    -0.7370119541823303
+    Node 19    1.2017186108140212
+    Node 20    -0.5244465174047537
+    Node 21    -2.373175429733983
+    Node 22    0.7518198148354298
+    Node 23    -1.3127897530429462
+    Node 24    0.9262751452185396
+    Node 25    -1.6878120327587733
+Sigmoid Node 1
+    Inputs    Weights
+    Threshold    -0.7085166309213069
+    Node 6    -2.027786350707938
+    Node 7    -3.129034706431575
+    Node 8    -5.616552875819087
+    Node 9    0.3714546060088847
+    Node 10    -1.404460883774451
+    Node 11    -0.9554893202959878
+    Node 12    -1.7119711480278788
+    Node 13    -2.369823949197175
+    Node 14    -2.1471271955298765
+    Node 15    3.1437265315061302
+    Node 16    3.0989492473719507
+    Node 17    -1.6051329368630518
+    Node 18    1.208458303621173
+    Node 19    2.1320551163352683
+    Node 20    -1.6962784942316724
+    Node 21    2.1573314946841604
+    Node 22    -3.3391133277520573
+    Node 23    -0.807560915104325
+    Node 24    -2.2348472203431293
+    Node 25    -1.1156957729482402
+Sigmoid Node 2
+    Inputs    Weights
+    Threshold    -0.6998471551036829
+    Node 6    0.28688905964294886
+    Node 7    -1.1284521419249427
+    Node 8    -0.992596994286092
+    Node 9    -0.1455659467032601
+    Node 10    1.4600348586415632
+    Node 11    1.4285663385895089
+    Node 12    -0.3641675456546209
+    Node 13    1.200807481485559
+    Node 14    -0.90638906436089
+    Node 15    -1.799310251293713
+    Node 16    -1.5112695066391308
+    Node 17    -0.8669666077704117
+    Node 18    -2.3389311819148504
+    Node 19    -1.314524143089845
+    Node 20    2.2698572881835113
+    Node 21    0.6607772417102303
+    Node 22    -1.2476434862946955
+    Node 23    0.7214837089798184
+    Node 24    -0.7603546629491484
+    Node 25    0.6654595733174976
+Sigmoid Node 3
+    Inputs    Weights
+    Threshold    -0.2797317556286647
+    Node 6    -1.82349496304315
+    Node 7    1.6907039247073532
+    Node 8    4.495783441609251
+    Node 9    0.7857111662998688
+    Node 10    -1.604335648835305
+    Node 11    -1.9216111479306963
+    Node 12    -1.400540280335296
+    Node 13    -2.0183102063178158
+    Node 14    -3.055067671058906
+    Node 15    -3.2353808950742433
+    Node 16    -2.3715426340479677
+    Node 17    2.989636829998871
+    Node 18    1.3606714353456713
+    Node 19    -3.5883721183640573
+    Node 20    -1.8774077125484163
+    Node 21    -2.0778474537155933
+    Node 22    -2.678583372350908
+    Node 23    -1.144630926113078
+    Node 24    -3.1559197822087532
+    Node 25    -1.1540972932250215
+Sigmoid Node 4
+    Inputs    Weights
+    Threshold    -0.7415243654693718
+    Node 6    -1.1521196213701286
+    Node 7    -2.511683443395058
+    Node 8    0.9597475473938022
+    Node 9    -0.6921825897747177
+    Node 10    -0.4958257811923439
+    Node 11    1.686505267331666
+    Node 12    -1.7796069338869476
+    Node 13    -1.210968276899995
+    Node 14    1.1684873080800062
+    Node 15    0.955354895717602
+    Node 16    -2.446404214456032
+    Node 17    -3.043803191314657
+    Node 18    0.21277338992070868
+    Node 19    -1.954528649396248
+    Node 20    -0.7634806958333156
+    Node 21    -0.9518323790256165
+    Node 22    2.350525542207702
+    Node 23    -1.4921768429877853
+    Node 24    1.7918422224854682
+    Node 25    -1.8861176566011963
+Sigmoid Node 5
+    Inputs    Weights
+    Threshold    -1.5277072460697616
+    Node 6    -1.3768178668560658
+    Node 7    1.5157295496528522
+    Node 8    0.44344652213737373
+    Node 9    -2.13705119151941
+    Node 10    -0.5258250338923897
+    Node 11    -0.44274534728172155
+    Node 12    1.597701896557633
+    Node 13    -1.6016521755122766
+    Node 14    -1.474705079512396
+    Node 15    0.8114493381863948
+    Node 16    -0.45689650797658893
+    Node 17    -1.6399047732368737
+    Node 18    -2.718367182529498
+    Node 19    0.6961678259690888
+    Node 20    -0.7502639308848648
+    Node 21    -1.5167238090491997
+    Node 22    0.5376311767333414
+    Node 23    1.049753706694591
+    Node 24    -0.16399023591062403
+    Node 25    2.692385864623973
+Sigmoid Node 6
+    Inputs    Weights
+    Threshold    0.5431149748770201
+    Attrib erythema    0.4540634897333024
+    Attrib scaling    0.3695514228787453
+    Attrib definite borders    0.48701899069565974
+    Attrib itching    0.48584925577508503
+    Attrib koebner phenomenon    0.3373948858073723
+    Attrib polygonal papules    0.4871681390449749
+    Attrib follicular papules    -0.8125175551014968
+    Attrib oral mucosal involvement    0.1947736093582242
+    Attrib knee and elbow involvement    0.18391890164153288
+    Attrib scalp involvement    0.3554950516026903
+    Attrib family history    -0.27713604170796186
+    Attrib melanin incontinence    0.13110786079966166
+    Attrib eosinophils in the infiltrate    -0.18065139803844393
+    Attrib PNL infiltrate    0.1738107558569291
+    Attrib fibrosis of the papillary dermis    -0.7214300707585002
+    Attrib exocytosis    -0.2578361093940618
+    Attrib acanthosis    0.10457918556851335
+    Attrib hyperkeratosis    -0.042087942842805606
+    Attrib parakeratosis    0.35220859280994604
+    Attrib clubbing of the rete ridges    0.9850641197676383
+    Attrib elongation of the rete ridges    0.6934206891260156
+    Attrib thinning of the suprapapillary epidermis    0.9910959044112281
+    Attrib spongiform pustule    0.05878036198567757
+    Attrib munro microabcess    0.48298654728479484
+    Attrib focal hypergranulosis    0.22244685819834162
+    Attrib disappearance of the granular layer    0.5031622225378004
+    Attrib vacuolisation and damage of basal layer    0.3434534180177078
+    Attrib spongiosis    -1.2699902028425822
+    Attrib saw-tooth appearance of retes    0.4861777280463607
+    Attrib follicular horn plug    -0.7901477922970297
+    Attrib perifollicular parakeratosis    -0.7717483408094594
+    Attrib inflammatory monoluclear inflitrate    0.3628912432154971
+    Attrib band-like infiltrate    0.554362853825924
+    Attrib Age    0.4637880847207899
+Sigmoid Node 7
+    Inputs    Weights
+    Threshold    0.2324062014945805
+    Attrib erythema    -0.8477835133279382
+    Attrib scaling    -0.18195513648895809
+    Attrib definite borders    -0.2535094786140993
+    Attrib itching    -1.5302902914960215
+    Attrib koebner phenomenon    1.6461772030992758
+    Attrib polygonal papules    -0.463758104441331
+    Attrib follicular papules    0.7164118549573785
+    Attrib oral mucosal involvement    -0.4666882398178884
+    Attrib knee and elbow involvement    0.4483914691770435
+    Attrib scalp involvement    0.48451158789156873
+    Attrib family history    0.45113367522353304
+    Attrib melanin incontinence    -0.3403954560152567
+    Attrib eosinophils in the infiltrate    -0.6629508058859143
+    Attrib PNL infiltrate    -1.4535728374201005
+    Attrib fibrosis of the papillary dermis    -1.755239185165904
+    Attrib exocytosis    0.17578027342008068
+    Attrib acanthosis    -0.9541385497647803
+    Attrib hyperkeratosis    -0.3648584949582249
+    Attrib parakeratosis    0.09656704216622496
+    Attrib clubbing of the rete ridges    0.6222088859474451
+    Attrib elongation of the rete ridges    -0.46551429749013823
+    Attrib thinning of the suprapapillary epidermis    0.6200535353361536
+    Attrib spongiform pustule    0.004129978891923419
+    Attrib munro microabcess    -0.0736524496714098
+    Attrib focal hypergranulosis    -0.36908718617179087
+    Attrib disappearance of the granular layer    2.9065382369353934
+    Attrib vacuolisation and damage of basal layer    -0.4092192166394315
+    Attrib spongiosis    -0.027840925204019453
+    Attrib saw-tooth appearance of retes    -0.46920791084635044
+    Attrib follicular horn plug    0.5236500647387013
+    Attrib perifollicular parakeratosis    1.1047946737197938
+    Attrib inflammatory monoluclear inflitrate    0.02747969760442206
+    Attrib band-like infiltrate    -1.1100685661166152
+    Attrib Age    -0.23704316424317995
+Sigmoid Node 8
+    Inputs    Weights
+    Threshold    0.08602242341031512
+    Attrib erythema    -2.5502470944439066
+    Attrib scaling    -1.1666077149752179
+    Attrib definite borders    -0.6720163055419136
+    Attrib itching    -2.4166412300227
+    Attrib koebner phenomenon    2.9091492485224744
+    Attrib polygonal papules    -0.4928476385107129
+    Attrib follicular papules    0.4174086703518032
+    Attrib oral mucosal involvement    -0.5396607851865014
+    Attrib knee and elbow involvement    -1.1430762525675313
+    Attrib scalp involvement    -0.6804820490092487
+    Attrib family history    0.517772593048441
+    Attrib melanin incontinence    -0.4430808950408046
+    Attrib eosinophils in the infiltrate    -1.3743675429925384
+    Attrib PNL infiltrate    -4.654514389776812
+    Attrib fibrosis of the papillary dermis    1.5088544803053754
+    Attrib exocytosis    -0.1369099084919643
+    Attrib acanthosis    -1.3366138739281508
+    Attrib hyperkeratosis    0.650015093374059
+    Attrib parakeratosis    0.9845350954241037
+    Attrib clubbing of the rete ridges    -0.4543650129553903
+    Attrib elongation of the rete ridges    0.3688203305145036
+    Attrib thinning of the suprapapillary epidermis    -0.5604224553059529
+    Attrib spongiform pustule    -0.6736449443397168
+    Attrib munro microabcess    -0.5110680596125667
+    Attrib focal hypergranulosis    -0.4398876237233209
+    Attrib disappearance of the granular layer    5.957763473540126
+    Attrib vacuolisation and damage of basal layer    -0.5665230662326205
+    Attrib spongiosis    -1.5920147982906565
+    Attrib saw-tooth appearance of retes    -0.5767401109874409
+    Attrib follicular horn plug    0.7125865457647899
+    Attrib perifollicular parakeratosis    1.099553183611986
+    Attrib inflammatory monoluclear inflitrate    0.3721380659532705
+    Attrib band-like infiltrate    -1.7106149734510556
+    Attrib Age    -0.13628160482517912
+Sigmoid Node 9
+    Inputs    Weights
+    Threshold    -0.15402992112414765
+    Attrib erythema    -0.3890998082903876
+    Attrib scaling    -0.4133525210679062
+    Attrib definite borders    -0.043520834881554324
+    Attrib itching    -0.13897525491082488
+    Attrib koebner phenomenon    0.3584072261650712
+    Attrib polygonal papules    0.206930093113516
+    Attrib follicular papules    -0.599336974143574
+    Attrib oral mucosal involvement    0.2406958019427865
+    Attrib knee and elbow involvement    -0.6408444837984725
+    Attrib scalp involvement    -0.3438748742566164
+    Attrib family history    -0.25530299199735984
+    Attrib melanin incontinence    0.22449772186712327
+    Attrib eosinophils in the infiltrate    0.2714788783741212
+    Attrib PNL infiltrate    -0.01818576203244753
+    Attrib fibrosis of the papillary dermis    0.18743659961008763
+    Attrib exocytosis    0.5708663800991621
+    Attrib acanthosis    -0.07159531662506474
+    Attrib hyperkeratosis    -0.15184980553362723
+    Attrib parakeratosis    -0.1581648501624782
+    Attrib clubbing of the rete ridges    -0.5359699387903192
+    Attrib elongation of the rete ridges    -0.46870446790656634
+    Attrib thinning of the suprapapillary epidermis    -0.4529604509855065
+    Attrib spongiform pustule    -0.052488228509436394
+    Attrib munro microabcess    -0.05841001673718625
+    Attrib focal hypergranulosis    0.20707765908701176
+    Attrib disappearance of the granular layer    0.20673779870081524
+    Attrib vacuolisation and damage of basal layer    0.270192606802254
+    Attrib spongiosis    0.6407028345527104
+    Attrib saw-tooth appearance of retes    0.262811683474589
+    Attrib follicular horn plug    -0.45729423111081274
+    Attrib perifollicular parakeratosis    -0.7455076220277519
+    Attrib inflammatory monoluclear inflitrate    -0.041719880128382174
+    Attrib band-like infiltrate    0.15543510525017187
+    Attrib Age    0.2581907710555062
+Sigmoid Node 10
+    Inputs    Weights
+    Threshold    0.1792980396707454
+    Attrib erythema    0.04395048103226922
+    Attrib scaling    -0.18217127447889697
+    Attrib definite borders    0.05926409123725336
+    Attrib itching    0.5435242653872832
+    Attrib koebner phenomenon    0.17895797253906276
+    Attrib polygonal papules    0.725883766950808
+    Attrib follicular papules    0.02538764644812073
+    Attrib oral mucosal involvement    0.5244046041356378
+    Attrib knee and elbow involvement    -0.11661352507345742
+    Attrib scalp involvement    -0.10343685618891678
+    Attrib family history    -0.06082125797035055
+    Attrib melanin incontinence    0.37480570429480264
+    Attrib eosinophils in the infiltrate    -0.11740984723018287
+    Attrib PNL infiltrate    -0.333409390463265
+    Attrib fibrosis of the papillary dermis    0.22325351944454538
+    Attrib exocytosis    0.23080603260254684
+    Attrib acanthosis    0.12463676281768593
+    Attrib hyperkeratosis    0.08310881937629183
+    Attrib parakeratosis    0.018687687459868183
+    Attrib clubbing of the rete ridges    -0.21543849729449874
+    Attrib elongation of the rete ridges    -0.06361129623228416
+    Attrib thinning of the suprapapillary epidermis    -0.138458098095836
+    Attrib spongiform pustule    -0.1588585161606781
+    Attrib munro microabcess    0.22528817929717343
+    Attrib focal hypergranulosis    0.44686385403442225
+    Attrib disappearance of the granular layer    0.059189867409979176
+    Attrib vacuolisation and damage of basal layer    0.555604460463834
+    Attrib spongiosis    -0.07403408613913816
+    Attrib saw-tooth appearance of retes    0.789238984587344
+    Attrib follicular horn plug    -0.05115423216514313
+    Attrib perifollicular parakeratosis    -0.02737567652116685
+    Attrib inflammatory monoluclear inflitrate    0.3134156946882629
+    Attrib band-like infiltrate    0.8446769004635307
+    Attrib Age    -0.044777843338890025
+Sigmoid Node 11
+    Inputs    Weights
+    Threshold    0.2646386374293023
+    Attrib erythema    -0.17440447982918447
+    Attrib scaling    -0.564761568758424
+    Attrib definite borders    -0.5689603309974743
+    Attrib itching    0.5745581865054843
+    Attrib koebner phenomenon    -0.3656001232858246
+    Attrib polygonal papules    0.5530557611842915
+    Attrib follicular papules    0.6214221766812014
+    Attrib oral mucosal involvement    0.3744061042404558
+    Attrib knee and elbow involvement    -0.1431873284026547
+    Attrib scalp involvement    -0.209746837344041
+    Attrib family history    -0.0980254681755438
+    Attrib melanin incontinence    0.23294849471536772
+    Attrib eosinophils in the infiltrate    -0.2739272763455587
+    Attrib PNL infiltrate    -0.5838677387311735
+    Attrib fibrosis of the papillary dermis    1.844405450504196
+    Attrib exocytosis    -0.4223601255272549
+    Attrib acanthosis    0.29608176255603225
+    Attrib hyperkeratosis    -0.13736287837156652
+    Attrib parakeratosis    -0.13239055433118652
+    Attrib clubbing of the rete ridges    -0.9601335758889383
+    Attrib elongation of the rete ridges    0.7942485307639501
+    Attrib thinning of the suprapapillary epidermis    -0.9343826309671965
+    Attrib spongiform pustule    -0.39701210445116897
+    Attrib munro microabcess    -0.32780633724318636
+    Attrib focal hypergranulosis    0.30370427344804785
+    Attrib disappearance of the granular layer    -0.6895644053425678
+    Attrib vacuolisation and damage of basal layer    0.3017205493118717
+    Attrib spongiosis    -0.7392600933222236
+    Attrib saw-tooth appearance of retes    0.5871141289915721
+    Attrib follicular horn plug    0.06422157938715294
+    Attrib perifollicular parakeratosis    0.1470564783948707
+    Attrib inflammatory monoluclear inflitrate    -0.03360851196207495
+    Attrib band-like infiltrate    0.6954958519474306
+    Attrib Age    -0.0609814866591606
+Sigmoid Node 12
+    Inputs    Weights
+    Threshold    0.5410258859644067
+    Attrib erythema    0.3775317863090876
+    Attrib scaling    0.5546414238876101
+    Attrib definite borders    0.09304337613085384
+    Attrib itching    -0.061919459674290266
+    Attrib koebner phenomenon    -0.139926274016814
+    Attrib polygonal papules    -0.2761560766464447
+    Attrib follicular papules    0.9247718667067065
+    Attrib oral mucosal involvement    -0.3240228062251221
+    Attrib knee and elbow involvement    0.9358609743067625
+    Attrib scalp involvement    0.5505628777699729
+    Attrib family history    0.41025893706101846
+    Attrib melanin incontinence    -0.2869552464365209
+    Attrib eosinophils in the infiltrate    -0.19327389737106887
+    Attrib PNL infiltrate    0.21184142309461332
+    Attrib fibrosis of the papillary dermis    -1.1636723121269044
+    Attrib exocytosis    -0.45132777562016346
+    Attrib acanthosis    0.004260783975701299
+    Attrib hyperkeratosis    0.008226146402061542
+    Attrib parakeratosis    0.4063537302746729
+    Attrib clubbing of the rete ridges    0.8309131459959472
+    Attrib elongation of the rete ridges    0.39920003800086695
+    Attrib thinning of the suprapapillary epidermis    0.758258606139707
+    Attrib spongiform pustule    0.11699257494733759
+    Attrib munro microabcess    0.013928360917693212
+    Attrib focal hypergranulosis    -0.25131254289275373
+    Attrib disappearance of the granular layer    0.14556677223442843
+    Attrib vacuolisation and damage of basal layer    -0.24255768833194316
+    Attrib spongiosis    -0.7572984867286392
+    Attrib saw-tooth appearance of retes    -0.25612679337993155
+    Attrib follicular horn plug    0.42883350749440224
+    Attrib perifollicular parakeratosis    0.913060793791424
+    Attrib inflammatory monoluclear inflitrate    -0.13579383573065854
+    Attrib band-like infiltrate    -0.33440712052661686
+    Attrib Age    -0.3152797372654011
+Sigmoid Node 13
+    Inputs    Weights
+    Threshold    0.7631347524413459
+    Attrib erythema    0.38984770550535386
+    Attrib scaling    0.2300371159066031
+    Attrib definite borders    0.4236142353000153
+    Attrib itching    0.4410932309853762
+    Attrib koebner phenomenon    0.46984411452749236
+    Attrib polygonal papules    0.6766120597624636
+    Attrib follicular papules    -0.8961803408418789
+    Attrib oral mucosal involvement    0.3235795155454378
+    Attrib knee and elbow involvement    0.07204109437486761
+    Attrib scalp involvement    0.1978447595665358
+    Attrib family history    -0.3262478308696648
+    Attrib melanin incontinence    0.11851043600322922
+    Attrib eosinophils in the infiltrate    -0.2191193831614511
+    Attrib PNL infiltrate    -0.04058080618454866
+    Attrib fibrosis of the papillary dermis    -0.6161182613131294
+    Attrib exocytosis    -0.1750391757035198
+    Attrib acanthosis    0.043541842149496086
+    Attrib hyperkeratosis    -0.07131433559762924
+    Attrib parakeratosis    0.41945772139960014
+    Attrib clubbing of the rete ridges    0.8770698359442016
+    Attrib elongation of the rete ridges    0.7881671812527259
+    Attrib thinning of the suprapapillary epidermis    0.8832620820330073
+    Attrib spongiform pustule    0.03725727312492442
+    Attrib munro microabcess    0.47174833297843455
+    Attrib focal hypergranulosis    0.25816804814362576
+    Attrib disappearance of the granular layer    0.4978240214531879
+    Attrib vacuolisation and damage of basal layer    0.4004595291824416
+    Attrib spongiosis    -1.342071602146886
+    Attrib saw-tooth appearance of retes    0.72399437529994
+    Attrib follicular horn plug    -0.8530597951883288
+    Attrib perifollicular parakeratosis    -0.850210593372157
+    Attrib inflammatory monoluclear inflitrate    0.4955306737463773
+    Attrib band-like infiltrate    0.6937285849487471
+    Attrib Age    0.5014707952661617
+Sigmoid Node 14
+    Inputs    Weights
+    Threshold    0.11656430746715853
+    Attrib erythema    -0.16128560104088147
+    Attrib scaling    -0.017855336904108243
+    Attrib definite borders    -0.3388400089722517
+    Attrib itching    0.6908502828817802
+    Attrib koebner phenomenon    -0.14389304287524163
+    Attrib polygonal papules    -0.19517952315915696
+    Attrib follicular papules    -0.4298039386751364
+    Attrib oral mucosal involvement    -0.14880274823933484
+    Attrib knee and elbow involvement    0.17408824044429996
+    Attrib scalp involvement    0.11799362710776069
+    Attrib family history    -0.24633792128295964
+    Attrib melanin incontinence    -0.2685461363695221
+    Attrib eosinophils in the infiltrate    -0.3185672149336515
+    Attrib PNL infiltrate    0.08276382576994908
+    Attrib fibrosis of the papillary dermis    1.4572249071664543
+    Attrib exocytosis    -0.8605232776182439
+    Attrib acanthosis    0.004339399078796003
+    Attrib hyperkeratosis    0.1409228997308394
+    Attrib parakeratosis    0.11768277541902308
+    Attrib clubbing of the rete ridges    0.985850819498887
+    Attrib elongation of the rete ridges    1.8330976714677854
+    Attrib thinning of the suprapapillary epidermis    0.9594809185233133
+    Attrib spongiform pustule    0.23717462894468677
+    Attrib munro microabcess    0.45251895563494526
+    Attrib focal hypergranulosis    -0.22527959889792346
+    Attrib disappearance of the granular layer    0.2662580057199859
+    Attrib vacuolisation and damage of basal layer    -0.25379944307601215
+    Attrib spongiosis    -1.8525419399553125
+    Attrib saw-tooth appearance of retes    -0.23584691138986516
+    Attrib follicular horn plug    -0.4319139690122534
+    Attrib perifollicular parakeratosis    -0.585713133936682
+    Attrib inflammatory monoluclear inflitrate    0.3102522759522473
+    Attrib band-like infiltrate    -0.13513144117523337
+    Attrib Age    0.6474456448672343
+Sigmoid Node 15
+    Inputs    Weights
+    Threshold    -0.6018879110083754
+    Attrib erythema    1.2902001272602235
+    Attrib scaling    0.5839145074782809
+    Attrib definite borders    -0.293160796467632
+    Attrib itching    1.7105499701507147
+    Attrib koebner phenomenon    -2.2576022110740457
+    Attrib polygonal papules    -0.616904137225467
+    Attrib follicular papules    1.2502688952535963
+    Attrib oral mucosal involvement    -0.09576311790297258
+    Attrib knee and elbow involvement    0.9567526778363356
+    Attrib scalp involvement    0.400110655916947
+    Attrib family history    0.4577636089890052
+    Attrib melanin incontinence    -0.3572616417258793
+    Attrib eosinophils in the infiltrate    0.4562390544889144
+    Attrib PNL infiltrate    2.2891985692839913
+    Attrib fibrosis of the papillary dermis    1.6834378259902167
+    Attrib exocytosis    -0.43861755471016584
+    Attrib acanthosis    0.823173565583026
+    Attrib hyperkeratosis    -0.28060496288038783
+    Attrib parakeratosis    -0.8653933682919771
+    Attrib clubbing of the rete ridges    -0.5165998026462103
+    Attrib elongation of the rete ridges    0.562163906846497
+    Attrib thinning of the suprapapillary epidermis    -0.5641020725671329
+    Attrib spongiform pustule    0.3796023282302054
+    Attrib munro microabcess    -0.13117210013701083
+    Attrib focal hypergranulosis    -0.4502545456927852
+    Attrib disappearance of the granular layer    -4.269877319881949
+    Attrib vacuolisation and damage of basal layer    -0.6042338409449725
+    Attrib spongiosis    1.0143645942924495
+    Attrib saw-tooth appearance of retes    -0.5974615210214027
+    Attrib follicular horn plug    0.7317239425427827
+    Attrib perifollicular parakeratosis    0.6772247201520413
+    Attrib inflammatory monoluclear inflitrate    -0.46040276252172485
+    Attrib band-like infiltrate    0.3184575192596325
+    Attrib Age    -0.6752381380619591
+Sigmoid Node 16
+    Inputs    Weights
+    Threshold    -0.2121516875434497
+    Attrib erythema    1.3997605261456936
+    Attrib scaling    1.0498880482333188
+    Attrib definite borders    0.5095871090752256
+    Attrib itching    1.3321835424478186
+    Attrib koebner phenomenon    -1.5181587985082652
+    Attrib polygonal papules    -0.6987181316699689
+    Attrib follicular papules    -0.10391112428826907
+    Attrib oral mucosal involvement    -0.1863920731741225
+    Attrib knee and elbow involvement    1.1917053699998437
+    Attrib scalp involvement    1.1624136948117805
+    Attrib family history    0.08373007250631669
+    Attrib melanin incontinence    -0.44117323425690036
+    Attrib eosinophils in the infiltrate    0.7953119991857588
+    Attrib PNL infiltrate    3.1535413681023328
+    Attrib fibrosis of the papillary dermis    -1.6729639411849788
+    Attrib exocytosis    0.11432995793563298
+    Attrib acanthosis    0.4426602014964233
+    Attrib hyperkeratosis    -0.018204658035315378
+    Attrib parakeratosis    -0.613213289636091
+    Attrib clubbing of the rete ridges    1.3180389414306624
+    Attrib elongation of the rete ridges    5.346297168557344E-4
+    Attrib thinning of the suprapapillary epidermis    1.1942147819937294
+    Attrib spongiform pustule    0.7335347212232649
+    Attrib munro microabcess    0.610266508830598
+    Attrib focal hypergranulosis    -0.46383417249098174
+    Attrib disappearance of the granular layer    -2.843302043213719
+    Attrib vacuolisation and damage of basal layer    -0.6051232218593573
+    Attrib spongiosis    0.5879631194677609
+    Attrib saw-tooth appearance of retes    -0.6753646705153539
+    Attrib follicular horn plug    -0.37760666241750773
+    Attrib perifollicular parakeratosis    -0.4502632501347407
+    Attrib inflammatory monoluclear inflitrate    -0.5360874596873371
+    Attrib band-like infiltrate    0.11461324450328039
+    Attrib Age    0.23454408387131334
+Sigmoid Node 17
+    Inputs    Weights
+    Threshold    -0.06547570740516394
+    Attrib erythema    -0.4552381963933809
+    Attrib scaling    0.22888298821710465
+    Attrib definite borders    0.3684310311114885
+    Attrib itching    -0.8797214293430858
+    Attrib koebner phenomenon    2.1236695767246823
+    Attrib polygonal papules    -0.35871308695218423
+    Attrib follicular papules    -1.0227495980889392
+    Attrib oral mucosal involvement    -0.44648292982155097
+    Attrib knee and elbow involvement    -0.34770895577582817
+    Attrib scalp involvement    0.21871567041367798
+    Attrib family history    -0.09454894866765892
+    Attrib melanin incontinence    -0.01992614206164545
+    Attrib eosinophils in the infiltrate    -0.10031963697507065
+    Attrib PNL infiltrate    -0.10421739694851956
+    Attrib fibrosis of the papillary dermis    -2.3264759914950424
+    Attrib exocytosis    0.021077350392692238
+    Attrib acanthosis    -0.3711251667650247
+    Attrib hyperkeratosis    0.09720285525823959
+    Attrib parakeratosis    0.9661359179219168
+    Attrib clubbing of the rete ridges    0.7837662679586435
+    Attrib elongation of the rete ridges    -0.7350135178124818
+    Attrib thinning of the suprapapillary epidermis    0.9647156439171855
+    Attrib spongiform pustule    0.35592634372106374
+    Attrib munro microabcess    -0.0667419532634045
+    Attrib focal hypergranulosis    0.01573557524367402
+    Attrib disappearance of the granular layer    2.9546209224718076
+    Attrib vacuolisation and damage of basal layer    -0.026268050965866173
+    Attrib spongiosis    -0.33884302543866984
+    Attrib saw-tooth appearance of retes    -0.37726047799093493
+    Attrib follicular horn plug    -0.4309748668533122
+    Attrib perifollicular parakeratosis    -0.4083838659633283
+    Attrib inflammatory monoluclear inflitrate    -0.0026212837112912046
+    Attrib band-like infiltrate    -0.9661417265033436
+    Attrib Age    -0.07053662809167699
+Sigmoid Node 18
+    Inputs    Weights
+    Threshold    -0.6725948096985054
+    Attrib erythema    -0.26786914397836165
+    Attrib scaling    -0.019544783158917667
+    Attrib definite borders    0.06130816122400137
+    Attrib itching    -0.4933790971479493
+    Attrib koebner phenomenon    0.23377063881268126
+    Attrib polygonal papules    -0.6928068993237673
+    Attrib follicular papules    -1.1233299161518517
+    Attrib oral mucosal involvement    -0.40030535872061906
+    Attrib knee and elbow involvement    -0.6529589918630416
+    Attrib scalp involvement    -0.0597567592377798
+    Attrib family history    -0.31883247092254796
+    Attrib melanin incontinence    -0.16625145158001747
+    Attrib eosinophils in the infiltrate    0.5379239903087056
+    Attrib PNL infiltrate    0.6945561666305119
+    Attrib fibrosis of the papillary dermis    0.34962840716956123
+    Attrib exocytosis    0.007731897158704118
+    Attrib acanthosis    0.08650636645928249
+    Attrib hyperkeratosis    -0.08004922999362557
+    Attrib parakeratosis    0.049222065171372
+    Attrib clubbing of the rete ridges    0.30714269469977035
+    Attrib elongation of the rete ridges    0.5848408889991202
+    Attrib thinning of the suprapapillary epidermis    0.5465172843882435
+    Attrib spongiform pustule    0.5563931485416875
+    Attrib munro microabcess    -0.13393066358948588
+    Attrib focal hypergranulosis    -0.24448907517687807
+    Attrib disappearance of the granular layer    0.2828180533095056
+    Attrib vacuolisation and damage of basal layer    -0.344357192411185
+    Attrib spongiosis    0.11932505312140476
+    Attrib saw-tooth appearance of retes    -0.70421672728062
+    Attrib follicular horn plug    -0.5640692470660776
+    Attrib perifollicular parakeratosis    -1.0041097913475332
+    Attrib inflammatory monoluclear inflitrate    -0.2738062738014718
+    Attrib band-like infiltrate    -0.8691665350053753
+    Attrib Age    0.8640443740911687
+Sigmoid Node 19
+    Inputs    Weights
+    Threshold    0.2106843373295972
+    Attrib erythema    1.6138430258809102
+    Attrib scaling    1.2814901778329206
+    Attrib definite borders    0.3371956090277186
+    Attrib itching    1.0884952864798716
+    Attrib koebner phenomenon    -1.5224661585854649
+    Attrib polygonal papules    -0.661773203390305
+    Attrib follicular papules    0.8222149515267198
+    Attrib oral mucosal involvement    -0.39660490610774946
+    Attrib knee and elbow involvement    1.5301558477970183
+    Attrib scalp involvement    1.1033970324299416
+    Attrib family history    0.4681796092750653
+    Attrib melanin incontinence    -0.5123711644981546
+    Attrib eosinophils in the infiltrate    0.7543692476332505
+    Attrib PNL infiltrate    2.8497991546587502
+    Attrib fibrosis of the papillary dermis    -1.5111692380981103
+    Attrib exocytosis    0.09645746711927057
+    Attrib acanthosis    0.7010623987022296
+    Attrib hyperkeratosis    -0.4331856364290723
+    Attrib parakeratosis    -0.41293019770580996
+    Attrib clubbing of the rete ridges    1.2050633571332094
+    Attrib elongation of the rete ridges    0.20037886160712268
+    Attrib thinning of the suprapapillary epidermis    1.089187631422065
+    Attrib spongiform pustule    0.4230101417375353
+    Attrib munro microabcess    0.3455216176945071
+    Attrib focal hypergranulosis    -0.5161213709274126
+    Attrib disappearance of the granular layer    -3.221786443405307
+    Attrib vacuolisation and damage of basal layer    -0.5894714746383551
+    Attrib spongiosis    1.0729303368446739
+    Attrib saw-tooth appearance of retes    -0.6745232738481319
+    Attrib follicular horn plug    0.04228093033377995
+    Attrib perifollicular parakeratosis    0.2575367181387525
+    Attrib inflammatory monoluclear inflitrate    -0.5998753933490252
+    Attrib band-like infiltrate    0.017787297821877726
+    Attrib Age    -0.1368284141057488
+Sigmoid Node 20
+    Inputs    Weights
+    Threshold    0.13193345240351842
+    Attrib erythema    0.08007049193664947
+    Attrib scaling    -0.26836658134490937
+    Attrib definite borders    0.14117383227775782
+    Attrib itching    0.5320979002298956
+    Attrib koebner phenomenon    0.2685191204855645
+    Attrib polygonal papules    0.9158699028158354
+    Attrib follicular papules    -0.059568020280231684
+    Attrib oral mucosal involvement    0.6394442857543681
+    Attrib knee and elbow involvement    -0.10850470242278351
+    Attrib scalp involvement    -0.1202643987478529
+    Attrib family history    -0.12325005563825332
+    Attrib melanin incontinence    0.5239789691319816
+    Attrib eosinophils in the infiltrate    -0.08349676826502142
+    Attrib PNL infiltrate    -0.3053118585816751
+    Attrib fibrosis of the papillary dermis    0.13001767641647297
+    Attrib exocytosis    0.330486075184452
+    Attrib acanthosis    0.03284068326543619
+    Attrib hyperkeratosis    0.09275290889877925
+    Attrib parakeratosis    -0.01615653264621482
+    Attrib clubbing of the rete ridges    -0.21232991662940703
+    Attrib elongation of the rete ridges    -0.19511576716652398
+    Attrib thinning of the suprapapillary epidermis    -0.2313462845079277
+    Attrib spongiform pustule    -0.19004945737156556
+    Attrib munro microabcess    0.22110920567751532
+    Attrib focal hypergranulosis    0.5853054240978931
+    Attrib disappearance of the granular layer    0.12778485754013313
+    Attrib vacuolisation and damage of basal layer    0.6945113791149621
+    Attrib spongiosis    -0.012959176439312688
+    Attrib saw-tooth appearance of retes    0.9174457296627185
+    Attrib follicular horn plug    -0.10306222908871236
+    Attrib perifollicular parakeratosis    -0.0833835087939329
+    Attrib inflammatory monoluclear inflitrate    0.32107004230343056
+    Attrib band-like infiltrate    0.9884075923854945
+    Attrib Age    -0.020358117360705485
+Sigmoid Node 21
+    Inputs    Weights
+    Threshold    -0.35936389609220937
+    Attrib erythema    0.852941267864679
+    Attrib scaling    -0.17836162326622657
+    Attrib definite borders    0.03816385262098017
+    Attrib itching    1.2873530919643281
+    Attrib koebner phenomenon    -1.053709599733638
+    Attrib polygonal papules    0.6869004750860683
+    Attrib follicular papules    -0.276567801882764
+    Attrib oral mucosal involvement    0.7088179633515406
+    Attrib knee and elbow involvement    -0.08576813478968844
+    Attrib scalp involvement    -0.08243254876955497
+    Attrib family history    -0.18753523609781722
+    Attrib melanin incontinence    0.49996857472493256
+    Attrib eosinophils in the infiltrate    0.4084827089289195
+    Attrib PNL infiltrate    1.714240216979426
+    Attrib fibrosis of the papillary dermis    0.40703765572906586
+    Attrib exocytosis    0.4882641322222791
+    Attrib acanthosis    0.5140065096306616
+    Attrib hyperkeratosis    -0.2736578726004471
+    Attrib parakeratosis    -0.5961373827160745
+    Attrib clubbing of the rete ridges    -0.7364447002775919
+    Attrib elongation of the rete ridges    -0.538982341126501
+    Attrib thinning of the suprapapillary epidermis    -0.6954835886772466
+    Attrib spongiform pustule    -0.10882915201214353
+    Attrib munro microabcess    0.021907780826213825
+    Attrib focal hypergranulosis    0.4909558669392776
+    Attrib disappearance of the granular layer    -2.37930037941251
+    Attrib vacuolisation and damage of basal layer    0.5632182004386831
+    Attrib spongiosis    1.6353804848671518
+    Attrib saw-tooth appearance of retes    0.7508016618731499
+    Attrib follicular horn plug    -0.2759294250961443
+    Attrib perifollicular parakeratosis    -0.6271772110361651
+    Attrib inflammatory monoluclear inflitrate    -0.0735342799580321
+    Attrib band-like infiltrate    1.1590277949279222
+    Attrib Age    -0.16442585014836059
+Sigmoid Node 22
+    Inputs    Weights
+    Threshold    0.32118802963135656
+    Attrib erythema    0.14356443277218314
+    Attrib scaling    0.0827598776559486
+    Attrib definite borders    -0.46389541057305334
+    Attrib itching    0.4075128682677144
+    Attrib koebner phenomenon    -0.45860943998691456
+    Attrib polygonal papules    -0.5355044472900334
+    Attrib follicular papules    0.8398584366517959
+    Attrib oral mucosal involvement    -0.5365357170462022
+    Attrib knee and elbow involvement    0.6596484251609266
+    Attrib scalp involvement    0.39801749890796473
+    Attrib family history    0.3962464655384926
+    Attrib melanin incontinence    -0.5549795095276803
+    Attrib eosinophils in the infiltrate    -0.4076133078343531
+    Attrib PNL infiltrate    -0.5276787699147198
+    Attrib fibrosis of the papillary dermis    1.568803150383635
+    Attrib exocytosis    -1.5656593934117746
+    Attrib acanthosis    0.17792513510688193
+    Attrib hyperkeratosis    0.2985070970473152
+    Attrib parakeratosis    0.2078918203202912
+    Attrib clubbing of the rete ridges    0.6289752231069174
+    Attrib elongation of the rete ridges    1.7890292987788157
+    Attrib thinning of the suprapapillary epidermis    0.5056758585700106
+    Attrib spongiform pustule    0.18849995577028653
+    Attrib munro microabcess    0.06622589295185535
+    Attrib focal hypergranulosis    -0.5424649297768082
+    Attrib disappearance of the granular layer    0.080583311407419
+    Attrib vacuolisation and damage of basal layer    -0.5036212743814129
+    Attrib spongiosis    -2.0519273803050995
+    Attrib saw-tooth appearance of retes    -0.539702204931621
+    Attrib follicular horn plug    0.21235547004166108
+    Attrib perifollicular parakeratosis    0.555950807034299
+    Attrib inflammatory monoluclear inflitrate    0.06538499685957619
+    Attrib band-like infiltrate    -0.4657414485002181
+    Attrib Age    -0.004288203189211341
+Sigmoid Node 23
+    Inputs    Weights
+    Threshold    0.383197584355313
+    Attrib erythema    0.2428345670750182
+    Attrib scaling    0.05302960180240794
+    Attrib definite borders    -0.0945105922166212
+    Attrib itching    0.24269319586841687
+    Attrib koebner phenomenon    -0.22089119749876981
+    Attrib polygonal papules    0.4220289025901297
+    Attrib follicular papules    0.9596012843234999
+    Attrib oral mucosal involvement    0.2863716302625428
+    Attrib knee and elbow involvement    0.3833024485974111
+    Attrib scalp involvement    0.07954507121063761
+    Attrib family history    0.22374777028983336
+    Attrib melanin incontinence    0.07174968535578252
+    Attrib eosinophils in the infiltrate    -0.01936852413817654
+    Attrib PNL infiltrate    -0.006057119452902573
+    Attrib fibrosis of the papillary dermis    -0.5480844420702206
+    Attrib exocytosis    0.34137385011860144
+    Attrib acanthosis    -0.10872299718056978
+    Attrib hyperkeratosis    -0.11238989344611573
+    Attrib parakeratosis    -0.13215195941054583
+    Attrib clubbing of the rete ridges    -0.3977610626411936
+    Attrib elongation of the rete ridges    -0.6321080474213672
+    Attrib thinning of the suprapapillary epidermis    -0.567898133569763
+    Attrib spongiform pustule    -0.2822453482411011
+    Attrib munro microabcess    0.0343864773666346
+    Attrib focal hypergranulosis    0.2119553189062749
+    Attrib disappearance of the granular layer    -0.5308208870831201
+    Attrib vacuolisation and damage of basal layer    0.2469527595716542
+    Attrib spongiosis    0.4983809133421381
+    Attrib saw-tooth appearance of retes    0.4719603856344655
+    Attrib follicular horn plug    0.37242013268828367
+    Attrib perifollicular parakeratosis    0.6804180850841421
+    Attrib inflammatory monoluclear inflitrate    -0.09195408788384743
+    Attrib band-like infiltrate    0.5174933120032887
+    Attrib Age    -0.4778830543224755
+Sigmoid Node 24
+    Inputs    Weights
+    Threshold    0.2498719742862762
+    Attrib erythema    0.08543285594569378
+    Attrib scaling    -0.027234589950423313
+    Attrib definite borders    -0.4777581348916934
+    Attrib itching    0.7617393305712298
+    Attrib koebner phenomenon    -0.5194970301113178
+    Attrib polygonal papules    -0.30712341628764817
+    Attrib follicular papules    0.24777894949515727
+    Attrib oral mucosal involvement    -0.347411849072726
+    Attrib knee and elbow involvement    0.5107166567651624
+    Attrib scalp involvement    0.374671687600018
+    Attrib family history    0.033707085265863565
+    Attrib melanin incontinence    -0.325408070966071
+    Attrib eosinophils in the infiltrate    -0.4658091286892737
+    Attrib PNL infiltrate    -0.014562418454980804
+    Attrib fibrosis of the papillary dermis    1.550383771791397
+    Attrib exocytosis    -1.1632194553671005
+    Attrib acanthosis    0.11816942523581708
+    Attrib hyperkeratosis    0.14682527074355134
+    Attrib parakeratosis    0.16814394074531902
+    Attrib clubbing of the rete ridges    0.6659524485673738
+    Attrib elongation of the rete ridges    1.826955391252815
+    Attrib thinning of the suprapapillary epidermis    0.6201268277984229
+    Attrib spongiform pustule    0.18274342913273547
+    Attrib munro microabcess    0.1357898639031005
+    Attrib focal hypergranulosis    -0.33875453518396836
+    Attrib disappearance of the granular layer    -0.07679114286769352
+    Attrib vacuolisation and damage of basal layer    -0.3559666583113149
+    Attrib spongiosis    -1.9591342902349567
+    Attrib saw-tooth appearance of retes    -0.3045723957476458
+    Attrib follicular horn plug    -0.09689694130702965
+    Attrib perifollicular parakeratosis    0.07083788336548202
+    Attrib inflammatory monoluclear inflitrate    0.0922653989730196
+    Attrib band-like infiltrate    -0.19613117418278359
+    Attrib Age    0.2920883731845898
+Sigmoid Node 25
+    Inputs    Weights
+    Threshold    0.41651636639833894
+    Attrib erythema    0.1538247179662119
+    Attrib scaling    0.029747707138963048
+    Attrib definite borders    -0.11831870806925757
+    Attrib itching    0.12409698785278976
+    Attrib koebner phenomenon    -0.33628604654183425
+    Attrib polygonal papules    0.42709502806447436
+    Attrib follicular papules    1.3438295293016858
+    Attrib oral mucosal involvement    0.21020392848570466
+    Attrib knee and elbow involvement    0.6110344893072882
+    Attrib scalp involvement    0.24549713453338218
+    Attrib family history    0.5197024447245299
+    Attrib melanin incontinence    0.2283542358224072
+    Attrib eosinophils in the infiltrate    -0.026974197285502613
+    Attrib PNL infiltrate    -0.21019577687842003
+    Attrib fibrosis of the papillary dermis    -0.8716159626538315
+    Attrib exocytosis    0.005824828976503491
+    Attrib acanthosis    -0.08642038210403703
+    Attrib hyperkeratosis    -0.09264047115833689
+    Attrib parakeratosis    0.13472697930268368
+    Attrib clubbing of the rete ridges    -0.3847254549200125
+    Attrib elongation of the rete ridges    -0.7390085494928058
+    Attrib thinning of the suprapapillary epidermis    -0.6478688832476741
+    Attrib spongiform pustule    -0.33882052445657906
+    Attrib munro microabcess    -0.27036767985084664
+    Attrib focal hypergranulosis    0.3229403794684349
+    Attrib disappearance of the granular layer    -0.543324646365088
+    Attrib vacuolisation and damage of basal layer    0.3353124160784771
+    Attrib spongiosis    0.2716091180553975
+    Attrib saw-tooth appearance of retes    0.463909637395524
+    Attrib follicular horn plug    0.7593217673199095
+    Attrib perifollicular parakeratosis    1.2109879478597612
+    Attrib inflammatory monoluclear inflitrate    -0.3032774360135633
+    Attrib band-like infiltrate    0.48453788902324935
+    Attrib Age    -0.705619062769749
+Class 1
+    Input
+    Node 0
+Class 2
+    Input
+    Node 1
+Class 3
+    Input
+    Node 2
+Class 4
+    Input
+    Node 3
+Class 5
+    Input
+    Node 4
+Class 6
+    Input
+    Node 5
+
+
+Time taken to build model: 2.92 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances         360               98.3607 %
+Incorrectly Classified Instances         6                1.6393 %
+Kappa statistic                          0.9795
+Mean absolute error                      0.0116
+Root mean squared error                  0.077 
+Relative absolute error                  4.3685 %
+Root relative squared error             21.0996 %
+Total Number of Instances              366     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     1
+                 0,934    0,007    0,966      0,934    0,950      0,940    0,991     0,971     2
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     3
+                 0,959    0,013    0,922      0,959    0,940      0,931    0,988     0,950     4
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     5
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     6
+Weighted Avg.    0,984    0,003    0,984      0,984    0,984      0,981    0,997     0,989     
+
+=== Confusion Matrix ===
+
+   a   b   c   d   e   f   <-- classified as
+ 112   0   0   0   0   0 |   a = 1
+   0  57   0   4   0   0 |   b = 2
+   0   0  72   0   0   0 |   c = 3
+   0   2   0  47   0   0 |   d = 4
+   0   0   0   0  52   0 |   e = 5
+   0   0   0   0   0  20 |   f = 6
+

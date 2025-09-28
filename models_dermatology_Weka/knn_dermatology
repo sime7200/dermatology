@@ -1,0 +1,84 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.lazy.IBk -K 3 -W 0 -A "weka.core.neighboursearch.LinearNNSearch -A \"weka.core.EuclideanDistance -R first-last\""
+Relation:     dermatology2-weka.filters.unsupervised.attribute.NumericToNominal-Rlast
+Instances:    366
+Attributes:   35
+              erythema
+              scaling
+              definite borders
+              itching
+              koebner phenomenon
+              polygonal papules
+              follicular papules
+              oral mucosal involvement
+              knee and elbow involvement
+              scalp involvement
+              family history
+              melanin incontinence
+              eosinophils in the infiltrate
+              PNL infiltrate
+              fibrosis of the papillary dermis
+              exocytosis
+              acanthosis
+              hyperkeratosis
+              parakeratosis
+              clubbing of the rete ridges
+              elongation of the rete ridges
+              thinning of the suprapapillary epidermis
+              spongiform pustule
+              munro microabcess
+              focal hypergranulosis
+              disappearance of the granular layer
+              vacuolisation and damage of basal layer
+              spongiosis
+              saw-tooth appearance of retes
+              follicular horn plug
+              perifollicular parakeratosis
+              inflammatory monoluclear inflitrate
+              band-like infiltrate
+              Age
+              Class
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+IB1 instance-based classifier
+using 3 nearest neighbour(s) for classification
+
+
+Time taken to build model: 0 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances         355               96.9945 %
+Incorrectly Classified Instances        11                3.0055 %
+Kappa statistic                          0.9624
+Mean absolute error                      0.0177
+Root mean squared error                  0.098 
+Relative absolute error                  6.6292 %
+Root relative squared error             26.8503 %
+Total Number of Instances              366     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,991    0,000    1,000      0,991    0,996      0,994    0,997     0,995     1
+                 0,869    0,010    0,946      0,869    0,906      0,889    0,967     0,924     2
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     3
+                 0,959    0,025    0,855      0,959    0,904      0,890    0,989     0,897     4
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     5
+                 1,000    0,000    1,000      1,000    1,000      1,000    1,000     1,000     6
+Weighted Avg.    0,970    0,005    0,972      0,970    0,970      0,965    0,992     0,972     
+
+=== Confusion Matrix ===
+
+   a   b   c   d   e   f   <-- classified as
+ 111   1   0   0   0   0 |   a = 1
+   0  53   0   8   0   0 |   b = 2
+   0   0  72   0   0   0 |   c = 3
+   0   2   0  47   0   0 |   d = 4
+   0   0   0   0  52   0 |   e = 5
+   0   0   0   0   0  20 |   f = 6
+
